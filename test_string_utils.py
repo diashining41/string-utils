@@ -6,4 +6,8 @@ def test_reverse_text():
     assert reverse_text("") == ""
 
 
-# NOTE: count_vowels has no test yet — added in the first PR.
+def test_count_vowels():
+    assert count_vowels("hello") == 2
+    assert count_vowels("HELLO") == 2  # case-insensitive
+    assert count_vowels("xyz") == 0
+    assert count_vowels("") == 0
