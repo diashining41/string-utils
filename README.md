@@ -24,4 +24,4 @@ python -m pytest
 
 ## Contributing
 
-Contributions are welcome! Feel free to open an issue or a pull request if you notic a bug or want to add a helper.
+Contributions are welcome! Feel free to open an issue or a pull request if you notice a bug or want to add a helper.
